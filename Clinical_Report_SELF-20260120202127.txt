@@ -1,0 +1,20 @@
+CARDIOVASCULAR RISK ASSESSMENT REPORT
+
+Patient: Self-Assessment Patient
+ID: SELF-20260120202127
+Date: 2026-01-20T20:21:27.239010
+
+RISK ASSESSMENT RESULTS:
+- Risk Probability: 75.9%
+- Risk Level: High
+- Confidence: High
+
+CLINICAL RECOMMENDATIONS:
+Recommendation: Based on the assessment, the patient has high risk. Regular monitoring and lifestyle adjustments are advised.
+
+FEATURE IMPORTANCE:
+- age: 25.2%
+- chol: 10.4%
+- thalach: 19.3%
+- trestbps: 10.5%
+- oldpeak: 12.5%
